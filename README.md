@@ -1,3 +1,4 @@
+![Picture of Prototype](embedded_prototype.jpg)
 # Whack-A-Mole
 
 Dieses Repository enthält eine C‑Implementierung des Spiels „Hau den Maulwurf“, entwickelt unter Beachtung von einigen MISRA‑C‑Standards.
